@@ -77,6 +77,7 @@ const renderer = {
 };
 
 marked.setOptions({ gfm: true });
+// @ts-expect-error , not need to type fully
 marked.use({ renderer });
 
 // --- Types (simple) ---
